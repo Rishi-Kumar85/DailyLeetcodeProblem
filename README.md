@@ -27,6 +27,7 @@
 | [1254-number-of-closed-islands](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -221,6 +222,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/0295-find-median-from-data-stream) |
 | [0622-design-circular-queue](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/0622-design-circular-queue) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1357-apply-discount-every-n-orders) |
 ## Tree
 |  |
 | ------- |
@@ -422,6 +424,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1207-unique-number-of-occurrences](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1207-unique-number-of-occurrences) |
+| [1357-apply-discount-every-n-orders](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1357-apply-discount-every-n-orders) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Rishi-Kumar85/DailyLeetcodeProblem/tree/master/1657-determine-if-two-strings-are-close) |
